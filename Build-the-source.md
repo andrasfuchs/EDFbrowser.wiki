@@ -6,6 +6,7 @@
 3. Select Qt 5.5, MinGW 4.9.2 32 bit, msvc2013 32-bit and QtCreator (4.2 GB)
 4. Start QtCreator
 5. Open edfbrowser.pro
+6. Press Ctrl + B to build
 
 # Build on Windows with Visual Studio
 1. Download [Visual Studio Community Edition](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx)
