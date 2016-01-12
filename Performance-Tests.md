@@ -5,11 +5,10 @@ I had to use the Debug build (which is not advised) because I wanted to see the 
 
 The report show that EDF Browser never uses more than one core (max CPU is 25%), and the following methods are the most CPU-intense:
 
-37.9% ViewCurve::paintEvent
-16.3% SingalCurve::paintEvent
- 5.6% UI_SpectrumDockWindow::calculateFFT
- 3.3% UI_SpectrumDockWindow::compileSignalFromRawData
-
++ 37.9% ViewCurve::paintEvent  
++ 16.3% SingalCurve::paintEvent  
++  5.6% UI_SpectrumDockWindow::calculateFFT  
++  3.3% UI_SpectrumDockWindow::compileSignalFromRawData  
 
 Conclusions: 
 * The waveform view (ViewCurve) draws too many lines and in an ineffective way. The typical user doesn't need to see all tiny waveform segments, so that should be optimized. 
