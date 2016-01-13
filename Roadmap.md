@@ -2,7 +2,7 @@
 
 ## architecture
 * upgrade to C++ v11
-* upgrade to Qt 5.5
+* upgrade to Qt 5.5/5.6
 * change data buffers to QVector<double>
 * Signal class (events: ColorChanged, NameChanged, PositionChanged, GetFFTValues)
 * MVC: Signal, HistogramView, WaveformView, HistogramRuler, WaveformRuler, etc.
