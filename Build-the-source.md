@@ -1,11 +1,12 @@
 # Build on Linux
 
 # Build on Windows with QtCreator
-1. Download [QtCreator](http://www.qt.io/download)
-2. Run qt-unified-windows-x86-online.exe
-3. Select Qt 5.5, MinGW 4.9.2 32 bit, msvc2013 32-bit and QtCreator (4.2 GB)
+1. Download [Qt installer](https://www.qt.io/download-qt-installer)
+2. Run `qt-unified-windows-x64-4.5.1-online.exe`
+3. Select Qt 5.15 with MSVC 2019 64-bit, MinGW 8.1.0 64-bit and QtCreator 9
+![image](https://user-images.githubusercontent.com/910321/215496729-3e4bd630-831c-4d0e-8888-913f171c8444.png)
 4. Start QtCreator
-5. Open edfbrowser.pro
+5. Open `edfbrowser.pro`
 6. Press Ctrl + B to build
 
 # Build on Windows with Visual Studio
