@@ -21,3 +21,4 @@
 9. Open the generated `edfbrowser.sln` or the `edfbrowser.vcxproj`
 10. Press F7 to build
 11. If you have missing DLL files, copy them from the Qt binaries directory
+12. When ready to make a release, you can generate a standalone application file following [this tutorial](https://wiki.qt.io/Build_Standalone_Qt_Application_for_Windows)
