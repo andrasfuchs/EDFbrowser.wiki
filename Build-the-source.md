@@ -16,7 +16,7 @@
 4. Download [Qt 5.6 (beta)](https://www.qt.io/download-qt-installer)
 5. Install Qt with MSVC2019
 6. Start Qt shell (Start Menu / All Apps / Qt 5 / Qt 5.15 (MSVC 2019))
-7. Run generate_vs2015_project.bat
+7. Run `generate_vs2019_project.bat`
 8. Start Visual Studio
-9. Open the generated edfbrowser.vcxproj
+9. Open the generated `edfbrowser.vcxproj`
 10. Press F7 to build
