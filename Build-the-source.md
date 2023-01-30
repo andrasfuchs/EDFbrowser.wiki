@@ -10,13 +10,14 @@
 6. Press Ctrl + B to build
 
 # Build on Windows with Visual Studio
-1. Download [Visual Studio 2015 Community Edition](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx)
-2. Run vs_community_ENU.exe
+1. Download [Visual Studio Community Edition](https://visualstudio.microsoft.com/vs/community/)
+2. Run `vs_community_ENU.exe`
 3. Install Visual Studio
-4. Download [Qt 5.6 (beta)](https://www.qt.io/download-qt-installer)
-5. Install Qt with MSVC2019
+4. Download [Qt 5)](https://www.qt.io/download-qt-installer)
+5. Install Qt with MSVC 2019 64-bit
 6. Start Qt shell (Start Menu / All Apps / Qt 5 / Qt 5.15 (MSVC 2019))
 7. Run `generate_vs2019_project.bat`
 8. Start Visual Studio
-9. Open the generated `edfbrowser.vcxproj`
+9. Open the generated `edfbrowser.sln` or the `edfbrowser.vcxproj`
 10. Press F7 to build
+11. If you have missing DLL files, copy them from the Qt binaries directory
