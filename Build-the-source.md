@@ -14,8 +14,8 @@
 2. Run vs_community_ENU.exe
 3. Install Visual Studio
 4. Download [Qt 5.6 (beta)](https://www.qt.io/download-qt-installer)
-5. Install Qt with MSVC2015
-6. Start Qt shell (Start Menu / All Apps / Qt 5.6 / Qt 5.6 32 bit for Desktop (MSVC2015))
+5. Install Qt with MSVC2019
+6. Start Qt shell (Start Menu / All Apps / Qt 5 / Qt 5.15 (MSVC 2019))
 7. Run generate_vs2015_project.bat
 8. Start Visual Studio
 9. Open the generated edfbrowser.vcxproj
