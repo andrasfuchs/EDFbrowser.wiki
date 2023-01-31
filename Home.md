@@ -1,7 +1,7 @@
 Welcome to the EDFBrowser!
 ==============
 
-The original EDFBrowser v1.xx was created by [Teunis van Beelen](https://www.linkedin.com/in/teunis-van-beelen-a5ab1142/), this new v2.xx is an extended version with many new features and bugfixes.
+The original EDFBrowser v1.xx was created by [Teunis van Beelen](https://www.linkedin.com/in/teunis-van-beelen-a5ab1142/) between 2007 and 2015, and this new v2.xx is an extended version with many new features and bugfixes.
 
 This repository is maintained by [Andras Fuchs](https://www.linkedin.com/in/andrasfuchs).
 
