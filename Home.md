@@ -1,11 +1,11 @@
-Welcome to the EDFBrowser Pro!
+Welcome to the EDFBrowser!
 ==============
 
-The original EDFBrowser was created by Teunis van Beelen.
+The original EDFBrowser v1.xx was created by [Teunis van Beelen](https://www.linkedin.com/in/teunis-van-beelen-a5ab1142/), this new v2.xx is an extended version with many new features and bugfixes.
 
-This Pro version is an extended version of the original and maintained by [Andras Fuchs](linkedin.com/in/andrasfuchs).
+This repository is maintained by [Andras Fuchs](https://www.linkedin.com/in/andrasfuchs).
 
-New features in the Pro version
+New features
 -----------
 
 * Software architecture
